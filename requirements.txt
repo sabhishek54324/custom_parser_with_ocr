@@ -1,0 +1,15 @@
+fastapi==0.110.3
+uvicorn[standard]==0.29.0
+pydantic==2.12.5
+python-multipart==0.0.21
+# Docling and its core dependencies
+docling[rapidocr]==2.67.0
+docling-core==2.58.1
+easyocr==1.7.2
+# Other dependencies from the original parser
+numpy==2.2.2
+pdf2image==1.17.0
+pytesseract==0.3.13
+pdfplumber==0.11.9
+shapely==2.1.2
+pydantic-settings==2.12.0
